@@ -13,7 +13,9 @@ let basic_setup = Jv.get Jv.global "__CM__basic_setup" |> Extension.of_jv
 
 let init ?doc ?(exts = []) () =
   let extensions = List.append [ basic_setup; Merlin_codemirror.ocaml ] exts in
-  let config = EditorStateConfig.create ?doc ~extensions () in
+  let config =
+    EditorStateConfig.create ?doc ~extensions:(Extension.of_list extensions) ()
+  in
   let state = EditorState.create ~config () in
   let config =
     EditorViewConfig.create ~state

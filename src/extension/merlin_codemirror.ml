@@ -32,7 +32,6 @@ module Extensions (Worker : Merlin_client.WORKER) = struct
         in
         Lint.Diagnostic.create ~source ~from ~to_ ~severity ~message:main ())
       result
-    |> Array.of_list
 
   let keywords =
     List.map

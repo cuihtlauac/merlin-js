@@ -53,12 +53,13 @@ let _ =
   in
   let state =
     let extensions =
-      [
-        basic_setup;
-        keymap;
-        Merlin_codemirror.ocaml;
-        LSPClient.plugin client ~file_uri ~language_id:"ocaml" ();
-      ]
+      Extension.of_list
+        [
+          basic_setup;
+          keymap;
+          Merlin_codemirror.ocaml;
+          LSPClient.plugin client ~file_uri ~language_id:"ocaml" ();
+        ]
     in
     State.EditorState.create
       ~config:

@@ -7,5 +7,5 @@ dev-repo:     "git+https://github.com/voodoos/merlin-js.git"
 license:      "MIT"
 
 pin-depends: [
-  ["code-mirror.dev" "git+https://github.com/patricoferris/jsoo-code-mirror#8fe48910e265ff87f9fc94ceb7b3d19fac102a96"]
+  ["code-mirror.dev" "git+https://github.com/patricoferris/jsoo-code-mirror#e1812a8b0c308b4dd778e337e5e99c6a626fc994"]
 ]
